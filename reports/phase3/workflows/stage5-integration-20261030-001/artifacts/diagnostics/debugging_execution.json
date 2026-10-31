@@ -1,0 +1,55 @@
+{
+  "name": "DEBUGGING_AGENT",
+  "objective": "Diagnose syntax, archived failures, and suspicious error-handling patterns without applying fixes.",
+  "status": "PASS",
+  "started_utc": "2026-10-30T14:40:12Z",
+  "duration_seconds": 0.06635212898254395,
+  "inputs": [
+    "Existing source modules",
+    "Existing test infrastructure",
+    "Protected artifact metadata"
+  ],
+  "outputs": [
+    "reports/agent_validation/agent_3_debugging.md",
+    "reports/agent_validation/debugging_execution.json",
+    "reports/phase3/workflows/stage5-integration-20261030-001/receipts/diagnostics.json"
+  ],
+  "checks": [
+    {
+      "name": "Workflow evidence consumed",
+      "status": "PASS",
+      "detail": "mode=workflow; artifacts=3"
+    },
+    {
+      "name": "Python syntax diagnostics",
+      "status": "PASS",
+      "detail": "Compiled 55 files; errors=0"
+    },
+    {
+      "name": "Latest archived test log",
+      "status": "PASS",
+      "detail": "Inspected reports/test_evaluation/tests.log; failure markers=0"
+    },
+    {
+      "name": "Silent broad-exception scan",
+      "status": "PASS",
+      "detail": "No silent broad exceptions"
+    },
+    {
+      "name": "Protected artifacts unchanged",
+      "status": "PASS",
+      "detail": "before=79 files, after=79 files"
+    }
+  ],
+  "warnings": [
+    "Recommendations are diagnostic only; no fixes were applied."
+  ],
+  "errors": [],
+  "limitations": [
+    "Read-only inspection outside the code-generation staging directory.",
+    "Static checks complement but do not replace human review."
+  ],
+  "protected_integrity": "UNCHANGED",
+  "tests_passed": 0,
+  "tests_failed": 0
+}

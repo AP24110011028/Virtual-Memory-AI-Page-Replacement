@@ -1,0 +1,31 @@
+{
+  "agent_id": "frontend",
+  "dependencies": [
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "7f056518d591b674d79cb80f9d26526a44aac469d3d2129b6db032dd8912c82f"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "2814f0a80278530af926b53bce5103d1ffa8440588ddab88d9967aa3f1db2306"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/integration_audit/integration_audit.json",
+          "sha256": "31a1d0f7ea9522b2187be1c726cd6738fac8c5fde4f3a72c6d75a7a27e45aa6a"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:frontend_audit",
+  "task_key": "frontend_audit",
+  "task_type": "FRONTEND_AUDIT",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

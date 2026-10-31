@@ -1,0 +1,56 @@
+{
+  "agent_id": "testing",
+  "dependencies": [
+    {
+      "agent_id": "backend",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/backend_audit/agent_6_backend.md",
+          "sha256": "a3633ed1d28c734b956ac07c44120bc57f996c2f67ad98cea2256ae527b997ad"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/backend_audit/backend_validation.json",
+          "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/backend_audit/backend_execution.json",
+          "sha256": "c0886cd90ee567a19525efd80e728cf51896182cbc142e55b12821f3d06e71f5"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/backend_audit/backend_audit.json",
+          "sha256": "85ec46fa54f63331ea38537c16fc1c2ec7565900105fc5fa94beca0102b8fa19"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:backend_audit",
+      "task_key": "backend_audit"
+    },
+    {
+      "agent_id": "debugging",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/diagnostics/agent_3_debugging.md",
+          "sha256": "b3e60bd5214399937f97b503a80b7bbf5c30a056c5bef149f83623828e329ac8"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/diagnostics/debugging_execution.json",
+          "sha256": "de9fd172e12bb5cc30a3e1af44fd66e37f8845d27cc8a94f28dac6010e06f05b"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/diagnostics/diagnostics.json",
+          "sha256": "60a616a8553a283593d357255ec31c894d53ad484d1d8695d88ada2932943697"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:diagnostics",
+      "task_key": "diagnostics"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage5-integration-20261030-001:functional_tests",
+  "task_key": "functional_tests",
+  "task_type": "FUNCTIONAL_TESTS",
+  "workflow_id": "stage5-integration-20261030-001"
+}

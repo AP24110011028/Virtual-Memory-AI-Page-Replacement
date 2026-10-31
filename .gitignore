@@ -1,0 +1,55 @@
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environments and credentials
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
+*.tmp
+
+# Runtime databases and generated logs
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.log
+
+# Backups and duplicate distributions
+backups/
+final_project/
+COA_Component_Wise_Submission/
+app/streamlit_app.pre_*.py
+.streamlit/config.pre_*.toml
+
+# Datasets not approved for public redistribution
+dataset/*.trace
+dataset/processed/
+dataset/phase2/*.csv
+dataset/phase2/*.npz
+dataset/phase4/*.npz
+
+# Large generated diagnostics
+diagnostics/results/error_categories.csv
+
+# Approved checkpoints and verified CSV/JSON/plots are intentionally NOT ignored.

@@ -1,0 +1,94 @@
+{
+  "agent_id": "testing",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/agent_6_backend.md",
+      "sha256": "8bea5d7e7e5fb8a1b19adb5bd36f66908ca2f04a508603eeb87cfbbd4cb2a661",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_validation.json",
+      "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_execution.json",
+      "sha256": "bbbe52b7fa40691dc532386aedc997aafcb766efa2ad94a68534564e4b3b21e8",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_audit.json",
+      "sha256": "19bd33139ed5587b4cd7a605c6d6c1dd50a1d889b34e8a66f761da4e48cb5abe",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/agent_3_debugging.md",
+      "sha256": "1db268e5cc4ce0f45dfe89884e3798271d7f98afb93e0297503778f81ab5ad2b",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/debugging_execution.json",
+      "sha256": "9787a54f2c06981dbd4c987e204185c624dce73225a4659b44ff705fbf6d4e61",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/diagnostics.json",
+      "sha256": "eeda575448fc95887cda8fc005a5353158b478c7c708319da72648d237b05f00",
+      "source_task": "diagnostics"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage6-final-verification-20261030-001/contexts/functional_tests.json",
+  "dependencies": [
+    {
+      "agent_id": "backend",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/agent_6_backend.md",
+          "sha256": "8bea5d7e7e5fb8a1b19adb5bd36f66908ca2f04a508603eeb87cfbbd4cb2a661"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_validation.json",
+          "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_execution.json",
+          "sha256": "bbbe52b7fa40691dc532386aedc997aafcb766efa2ad94a68534564e4b3b21e8"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/backend_audit/backend_audit.json",
+          "sha256": "19bd33139ed5587b4cd7a605c6d6c1dd50a1d889b34e8a66f761da4e48cb5abe"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:backend_audit",
+      "task_key": "backend_audit"
+    },
+    {
+      "agent_id": "debugging",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/agent_3_debugging.md",
+          "sha256": "1db268e5cc4ce0f45dfe89884e3798271d7f98afb93e0297503778f81ab5ad2b"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/debugging_execution.json",
+          "sha256": "9787a54f2c06981dbd4c987e204185c624dce73225a4659b44ff705fbf6d4e61"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/diagnostics/diagnostics.json",
+          "sha256": "eeda575448fc95887cda8fc005a5353158b478c7c708319da72648d237b05f00"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:diagnostics",
+      "task_key": "diagnostics"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:functional_tests",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

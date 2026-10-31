@@ -1,0 +1,8 @@
+{
+  "records": 24,
+  "individual_reports": 8,
+  "csv": "reports/agent_progress/execution_history.csv",
+  "pdf_status": "UNAVAILABLE",
+  "pdf": null,
+  "verified_measurements_only": true
+}

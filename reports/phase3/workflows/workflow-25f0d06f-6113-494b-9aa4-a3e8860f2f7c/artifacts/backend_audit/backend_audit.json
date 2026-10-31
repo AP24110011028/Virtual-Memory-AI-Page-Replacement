@@ -1,0 +1,94 @@
+{
+  "agent_id": "backend",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/integrity.json",
+      "sha256": "bd22b38e48e3f2cb8b5b3d3b06cce56b4a6a8ea58d6afeceda57525e278edf0e",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/data_integrity.json",
+      "sha256": "cbd6adf550ae8ec5a25c39f923ea7dc269735ed83c9317ecb28152e86485d923",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/agent_2_implementation.md",
+      "sha256": "75e7311e028e99d9bdd51d1b04521a8e6a8345606aa43a6bf4b084422722aba2",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/implementation_execution.json",
+      "sha256": "14c55b963b7e7e6f963dcd475b1ea518f96d961ba5fb168e18cf6c70e6edd82f",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/integration_audit.json",
+      "sha256": "a59740ed645273e133e8258171a94d92caa0307f071f5b50ed21d93fec7e2f28",
+      "source_task": "integration_audit"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/contexts/backend_audit.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/integrity.json",
+          "sha256": "bd22b38e48e3f2cb8b5b3d3b06cce56b4a6a8ea58d6afeceda57525e278edf0e"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/data_integrity.json",
+          "sha256": "cbd6adf550ae8ec5a25c39f923ea7dc269735ed83c9317ecb28152e86485d923"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "75e7311e028e99d9bdd51d1b04521a8e6a8345606aa43a6bf4b084422722aba2"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "14c55b963b7e7e6f963dcd475b1ea518f96d961ba5fb168e18cf6c70e6edd82f"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/integration_audit.json",
+          "sha256": "a59740ed645273e133e8258171a94d92caa0307f071f5b50ed21d93fec7e2f28"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:backend_audit",
+  "workflow_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c"
+}

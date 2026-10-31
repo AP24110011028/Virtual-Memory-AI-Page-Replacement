@@ -1,0 +1,27 @@
+{
+  "navigation": [
+    "Overview",
+    "Live Simulator",
+    "Algorithm Comparison",
+    "AI Model Lab",
+    "Research Experiments",
+    "Performance Analytics",
+    "Methodology",
+    "About Project"
+  ],
+  "controls": [
+    "STEP",
+    "RUN",
+    "PAUSE",
+    "RESET",
+    "NEXT EVICTION"
+  ],
+  "widget_counts": {
+    "button": 1,
+    "selectbox": 7,
+    "radio": 1,
+    "columns": 9,
+    "dataframe": 11,
+    "plotly_chart": 0
+  }
+}

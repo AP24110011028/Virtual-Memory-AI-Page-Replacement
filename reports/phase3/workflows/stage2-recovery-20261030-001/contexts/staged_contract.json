@@ -1,0 +1,9 @@
+{
+  "agent_id": "codegen",
+  "dependencies": [],
+  "schema_version": 1,
+  "task_id": "stage2-recovery-20261030-001:staged_contract",
+  "task_key": "staged_contract",
+  "task_type": "STAGED_CODE_GENERATION",
+  "workflow_id": "stage2-recovery-20261030-001"
+}

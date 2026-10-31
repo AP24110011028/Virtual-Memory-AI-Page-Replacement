@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "rows": 10,
+  "selected_margin_threshold": 0.1,
+  "selected_recency_threshold": 0.0,
+  "causal_source_check": true,
+  "protected_unchanged": true,
+  "acceptance": {
+    "aggregate_improved": true,
+    "large_frame_improvement_percent": 19.6251261084267,
+    "large_frame_at_least_2_percent": true,
+    "small_frame_max_regression_percent": 1.9207505974685037,
+    "small_frame_no_more_than_1_percent": false,
+    "gcc_aggregate_improved": true,
+    "swim_aggregate_improved": true,
+    "latency_increase_percent": 8.85044378305231,
+    "latency_within_20_percent": true,
+    "protected_unchanged": true,
+    "meets_measured_acceptance_criteria": false
+  },
+  "issues": []
+}

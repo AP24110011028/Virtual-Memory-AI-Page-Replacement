@@ -1,0 +1,58 @@
+{
+  "agent_id": "implementation",
+  "consumed_artifact_count": 4,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/integrity.json",
+      "sha256": "3ecc8710acee3d3fa20cd4868940e25424391b218b6d47165978222b19bbbc54",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/data_integrity.json",
+      "sha256": "a14a9d1d179da0fee4f17616d1e940fa814b7bf4f25f5c668c0578d80c214c45",
+      "source_task": "data_integrity"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/contexts/integration_audit.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/integrity.json",
+          "sha256": "3ecc8710acee3d3fa20cd4868940e25424391b218b6d47165978222b19bbbc54"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/data_integrity.json",
+          "sha256": "a14a9d1d179da0fee4f17616d1e940fa814b7bf4f25f5c668c0578d80c214c45"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:data_integrity",
+      "task_key": "data_integrity"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:integration_audit",
+  "workflow_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003"
+}

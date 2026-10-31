@@ -1,0 +1,11 @@
+{
+  "agent_id": "data",
+  "consumed_artifact_count": 0,
+  "consumed_artifacts": [],
+  "context_path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/contexts/data_integrity.json",
+  "dependencies": [],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:data_integrity",
+  "workflow_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003"
+}

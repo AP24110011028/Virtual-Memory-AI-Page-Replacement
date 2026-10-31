@@ -1,0 +1,78 @@
+{
+  "sequence": [
+    7,
+    0,
+    1,
+    2,
+    0,
+    3,
+    0,
+    4
+  ],
+  "expected": {
+    "FIFO": [
+      1,
+      7
+    ],
+    "LRU": [
+      2,
+      6
+    ],
+    "LFU": [
+      2,
+      6
+    ],
+    "OPT": [
+      2,
+      6
+    ]
+  },
+  "gru_parameters": 105841,
+  "checks": [
+    {
+      "name": "FIFO deterministic behavior",
+      "status": "PASS",
+      "detail": "hits/faults=(1, 7), expected=(1, 7)"
+    },
+    {
+      "name": "LRU deterministic behavior",
+      "status": "PASS",
+      "detail": "hits/faults=(2, 6), expected=(2, 6)"
+    },
+    {
+      "name": "LFU deterministic behavior",
+      "status": "PASS",
+      "detail": "hits/faults=(2, 6), expected=(2, 6)"
+    },
+    {
+      "name": "OPT deterministic behavior",
+      "status": "PASS",
+      "detail": "hits/faults=(2, 6), expected=(2, 6)"
+    },
+    {
+      "name": "State transition count",
+      "status": "PASS",
+      "detail": "events=8, position=8"
+    },
+    {
+      "name": "State arithmetic",
+      "status": "PASS",
+      "detail": "hits=1, faults=7, position=8"
+    },
+    {
+      "name": "Original GRU checkpoint loads",
+      "status": "PASS",
+      "detail": "parameters=105841"
+    },
+    {
+      "name": "Causal GRU policy boundary",
+      "status": "PASS",
+      "detail": "Online policy source has no target or oracle helper reference"
+    },
+    {
+      "name": "Replacement interface",
+      "status": "PASS",
+      "detail": "Walkthrough exposes step and reset"
+    }
+  ]
+}

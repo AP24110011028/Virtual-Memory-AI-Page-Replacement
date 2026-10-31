@@ -1,0 +1,77 @@
+{
+  "mode": "full",
+  "tests": {
+    "executed": true,
+    "status": "PASS",
+    "returncode": 0,
+    "tests_run": 35
+  },
+  "original_gru": {
+    "sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "expected_sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "hash_matches": true,
+    "loads": true,
+    "parameter_count": 105841
+  },
+  "protected_hashes_before": {
+    "models/gru_reuse.pt": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "dataset/gcc.trace": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "dataset/swim.trace": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "results/phase2/ai_comparison.csv": "2fb93cbd02ff00e897f7fc2f1e91001fe05fed14c1b55595ea462baba4e0aeb5"
+  },
+  "protected_hashes_after": {
+    "models/gru_reuse.pt": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "dataset/gcc.trace": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "dataset/swim.trace": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "results/phase2/ai_comparison.csv": "2fb93cbd02ff00e897f7fc2f1e91001fe05fed14c1b55595ea462baba4e0aeb5"
+  },
+  "protected_artifacts_unchanged": true,
+  "evaluation": {
+    "rows": 10,
+    "datasets": [
+      "GCC",
+      "SWIM"
+    ],
+    "frames": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "algorithms": [
+      "FIFO",
+      "LRU",
+      "LFU",
+      "OPT",
+      "GRU-AI"
+    ],
+    "issues": [],
+    "partition_requirement": "identical evaluation_split, first_source_step, last_source_step, and total accesses per configuration"
+  },
+  "v2": {
+    "status": "NOT_RUN",
+    "reason": "Pass --validate-v2 to validate the existing checkpoint"
+  },
+  "hybrid_preparation": {
+    "status": "PREPARED",
+    "tests": {
+      "executed": true,
+      "status": "PASS",
+      "returncode": 0,
+      "tests_run": 35
+    },
+    "original_gru_sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "configurations": 10,
+    "primary_metric": "page_faults",
+    "secondary_metrics": [
+      "hits",
+      "hit_rate",
+      "page_fault_rate",
+      "gap_to_opt",
+      "inference_latency"
+    ],
+    "original_policies_modified": false,
+    "frozen_test_use": "one final evaluation after validation-only selection"
+  }
+}

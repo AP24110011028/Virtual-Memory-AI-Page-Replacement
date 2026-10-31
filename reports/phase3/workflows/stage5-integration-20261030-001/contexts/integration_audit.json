@@ -1,0 +1,56 @@
+{
+  "agent_id": "implementation",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "e6c7478705ed7f80f071c2c6d10a72b6c3d30a9b97c3586ea01070e3de416f35"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "aea6060bb711e1e0c082ac693e2b6c4367e84f9e2ec6b5007731885c38419cc1"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "5fdb24e44766eb27e5b7dc4d9d6b6e9b967d0165117e3bef2c8da7169e7481a6"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "22f9e14eaf7f9ee7e021a96fbcfae65eec5d5c334d5c108d2be778f9baf018d0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/staged_contract/staged_contract.json",
+          "sha256": "78f4e4a1cba5684b943a8de82d34a6ed53a0ce02629ad427d24261401ce6f8da"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage5-integration-20261030-001:integration_audit",
+  "task_key": "integration_audit",
+  "task_type": "INTEGRATION_AUDIT",
+  "workflow_id": "stage5-integration-20261030-001"
+}

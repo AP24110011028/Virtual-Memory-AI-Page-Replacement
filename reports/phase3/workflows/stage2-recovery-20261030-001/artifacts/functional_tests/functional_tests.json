@@ -1,0 +1,94 @@
+{
+  "agent_id": "testing",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/agent_6_backend.md",
+      "sha256": "bdbdbef710c6a828f6c6e7fab0142541fbb95787c88bd9b01673ebc55daa444a",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_validation.json",
+      "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_execution.json",
+      "sha256": "66aa2801b61f5b0bd70c15f80c967653557103cec27067021586bfe53bcc4ee4",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_audit.json",
+      "sha256": "3fad9b152703f372db6192091436c895891605bc75d02063f4a58d13935e2280",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/agent_3_debugging.md",
+      "sha256": "4cb6eb530d98a764de229eb62a867433c9fa74d5c46a4d0675f1ca6d15351547",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/debugging_execution.json",
+      "sha256": "99dadee320a7e7c65ad30a3fb5a514f698e0cfa9e1178ff2e03af29320746a62",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/diagnostics.json",
+      "sha256": "f36d4b192a8b3637fbc21d15e2c17b031affc770bf6ffbf840f4ff651bf8cffd",
+      "source_task": "diagnostics"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage2-recovery-20261030-001/contexts/functional_tests.json",
+  "dependencies": [
+    {
+      "agent_id": "backend",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/agent_6_backend.md",
+          "sha256": "bdbdbef710c6a828f6c6e7fab0142541fbb95787c88bd9b01673ebc55daa444a"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_validation.json",
+          "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_execution.json",
+          "sha256": "66aa2801b61f5b0bd70c15f80c967653557103cec27067021586bfe53bcc4ee4"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/backend_audit/backend_audit.json",
+          "sha256": "3fad9b152703f372db6192091436c895891605bc75d02063f4a58d13935e2280"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-recovery-20261030-001:backend_audit",
+      "task_key": "backend_audit"
+    },
+    {
+      "agent_id": "debugging",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/agent_3_debugging.md",
+          "sha256": "4cb6eb530d98a764de229eb62a867433c9fa74d5c46a4d0675f1ca6d15351547"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/debugging_execution.json",
+          "sha256": "99dadee320a7e7c65ad30a3fb5a514f698e0cfa9e1178ff2e03af29320746a62"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/diagnostics/diagnostics.json",
+          "sha256": "f36d4b192a8b3637fbc21d15e2c17b031affc770bf6ffbf840f4ff651bf8cffd"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage2-recovery-20261030-001:diagnostics",
+      "task_key": "diagnostics"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage2-recovery-20261030-001:functional_tests",
+  "workflow_id": "stage2-recovery-20261030-001"
+}

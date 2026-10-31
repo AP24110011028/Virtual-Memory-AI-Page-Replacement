@@ -1,0 +1,34 @@
+{
+  "name": "CODE_GENERATION_AGENT",
+  "objective": "Generate and validate code only in an isolated staging directory.",
+  "status": "FAIL",
+  "started_utc": "2026-10-30T09:55:05Z",
+  "duration_seconds": 0.03271317481994629,
+  "inputs": [
+    "Existing source modules",
+    "Existing test infrastructure",
+    "Protected artifact metadata"
+  ],
+  "outputs": [
+    "reports/agent_validation/agent_1_code_generation.md",
+    "reports/agent_validation/codegen_execution.json"
+  ],
+  "checks": [
+    {
+      "name": "Protected artifacts unchanged",
+      "status": "PASS",
+      "detail": "before=68 files, after=68 files"
+    }
+  ],
+  "warnings": [],
+  "errors": [
+    "KeyError: 'mode'"
+  ],
+  "limitations": [
+    "Read-only inspection outside the code-generation staging directory.",
+    "Static checks complement but do not replace human review."
+  ],
+  "protected_integrity": "UNCHANGED",
+  "tests_passed": 0,
+  "tests_failed": 0
+}

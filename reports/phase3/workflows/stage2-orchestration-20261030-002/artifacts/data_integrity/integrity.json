@@ -1,0 +1,62 @@
+{
+  "mode": "full",
+  "page_size_bytes": 4096,
+  "workflow_context": {
+    "mode": "workflow",
+    "schema_version": 1,
+    "workflow_id": "stage2-orchestration-20261030-002",
+    "task_id": "stage2-orchestration-20261030-002:data_integrity",
+    "agent_id": "data",
+    "context_path": "reports/phase3/workflows/stage2-orchestration-20261030-002/contexts/data_integrity.json",
+    "dependencies": [],
+    "consumed_artifacts": [],
+    "consumed_artifact_count": 0,
+    "receipt_path": "reports/phase3/workflows/stage2-orchestration-20261030-002/receipts/data_integrity.json"
+  },
+  "traces": {
+    "GCC": {
+      "path": "dataset/gcc.trace",
+      "sha256": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+      "expected_sha256": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+      "hash_matches": true,
+      "processed_validation": {
+        "rows_checked": 1000000,
+        "first_step": 1,
+        "last_step": 1000000,
+        "reads_checked": 892816,
+        "writes_checked": 107184,
+        "mode": "full"
+      }
+    },
+    "SWIM": {
+      "path": "dataset/swim.trace",
+      "sha256": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+      "expected_sha256": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+      "hash_matches": true,
+      "processed_validation": {
+        "rows_checked": 1000000,
+        "first_step": 1,
+        "last_step": 1000000,
+        "reads_checked": 932830,
+        "writes_checked": 67170,
+        "mode": "full"
+      }
+    }
+  },
+  "metadata_warnings": [
+    "dataset/phase2/manifest.json source_sha256 for GCC differs from the authoritative trace hash and equals the processed CSV identity; source trace remains verified",
+    "dataset/phase2/manifest.json source_sha256 for SWIM differs from the authoritative trace hash and equals the processed CSV identity; source trace remains verified"
+  ],
+  "original_gru": {
+    "sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "expected_sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "hash_matches": true,
+    "loads": true,
+    "parameter_count": 105841
+  },
+  "causality": {
+    "inference_inputs": "historical features only",
+    "next_use_distance": "offline target/diagnostic only",
+    "opt": "offline oracle only"
+  }
+}

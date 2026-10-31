@@ -1,0 +1,56 @@
+{
+  "agent_id": "backend",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "e6c7478705ed7f80f071c2c6d10a72b6c3d30a9b97c3586ea01070e3de416f35"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "aea6060bb711e1e0c082ac693e2b6c4367e84f9e2ec6b5007731885c38419cc1"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "65157d47ab52f0c45d93f76ce1886016d328389e28a3e2d713639fee8d71fc68"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "89a8b63bb82e6cdbc8891ed70e8f225e8a09cca992dd374fb9191f5530840dea"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/integration_audit/integration_audit.json",
+          "sha256": "5831f31ebdeb9cd92ed45f5757ef828f759103c145443458df93345881de82fc"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage5-integration-20261030-001:backend_audit",
+  "task_key": "backend_audit",
+  "task_type": "BACKEND_AUDIT",
+  "workflow_id": "stage5-integration-20261030-001"
+}

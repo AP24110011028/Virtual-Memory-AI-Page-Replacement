@@ -1,0 +1,94 @@
+{
+  "agent_id": "implementation",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/integrity.json",
+      "sha256": "bd22b38e48e3f2cb8b5b3d3b06cce56b4a6a8ea58d6afeceda57525e278edf0e",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/data_integrity.json",
+      "sha256": "cbd6adf550ae8ec5a25c39f923ea7dc269735ed83c9317ecb28152e86485d923",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/agent_1_code_generation.md",
+      "sha256": "c5387f45647a029951b887c90cbf44f0c13b50612ef90068b64707947a776232",
+      "source_task": "staged_contract"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/codegen_execution.json",
+      "sha256": "74cf48bdbf04f8292d977155d06d6bdc301a75d1260b9c346bdde258964bb77f",
+      "source_task": "staged_contract"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/staged_contract.json",
+      "sha256": "80fa18ccd38615bca9512df8409b6dbec7e5bd761e53a691a402206312a4df54",
+      "source_task": "staged_contract"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/contexts/integration_audit.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/integrity.json",
+          "sha256": "bd22b38e48e3f2cb8b5b3d3b06cce56b4a6a8ea58d6afeceda57525e278edf0e"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/data_integrity/data_integrity.json",
+          "sha256": "cbd6adf550ae8ec5a25c39f923ea7dc269735ed83c9317ecb28152e86485d923"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "c5387f45647a029951b887c90cbf44f0c13b50612ef90068b64707947a776232"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "74cf48bdbf04f8292d977155d06d6bdc301a75d1260b9c346bdde258964bb77f"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/staged_contract/staged_contract.json",
+          "sha256": "80fa18ccd38615bca9512df8409b6dbec7e5bd761e53a691a402206312a4df54"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:integration_audit",
+  "workflow_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c"
+}

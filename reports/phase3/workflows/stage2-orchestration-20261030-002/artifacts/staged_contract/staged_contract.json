@@ -1,0 +1,11 @@
+{
+  "agent_id": "codegen",
+  "consumed_artifact_count": 0,
+  "consumed_artifacts": [],
+  "context_path": "reports/phase3/workflows/stage2-orchestration-20261030-002/contexts/staged_contract.json",
+  "dependencies": [],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage2-orchestration-20261030-002:staged_contract",
+  "workflow_id": "stage2-orchestration-20261030-002"
+}

@@ -1,0 +1,39 @@
+{
+  "agent_id": "debugging",
+  "dependencies": [
+    {
+      "agent_id": "frontend",
+      "artifacts": [],
+      "required": false,
+      "status": "READY",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:frontend_audit",
+      "task_key": "frontend_audit"
+    },
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "aa980126bbaf700258eacac10f2c425b3eea84a5350cb2affe5ea171f6f65464"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "b966e455cd1e7ee307df57d57a786d5ad966e77c166cce1510893845e403eb6e"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/integration_audit/integration_audit.json",
+          "sha256": "1ebc852d116986d044dc29aacb9e4800b123330b6db18d0388f1f1bcdb6b5b4e"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:diagnostics",
+  "task_key": "diagnostics",
+  "task_type": "DEBUGGING_AUDIT",
+  "workflow_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57"
+}

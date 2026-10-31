@@ -1,0 +1,72 @@
+[
+  {
+    "dataset": "GCC",
+    "frames": 16,
+    "step": 850080,
+    "requested": 251689,
+    "gru_victim": 206768,
+    "lru_victim": 213103,
+    "opt_victim": 104591,
+    "gru_prediction": 471.9521484375,
+    "gru_actual_reuse": 204,
+    "lru_actual_reuse": 12691,
+    "opt_actual_reuse": 149921,
+    "category": "short-range reuse overestimated"
+  },
+  {
+    "dataset": "GCC",
+    "frames": 32,
+    "step": 850287,
+    "requested": 201792,
+    "gru_victim": 204206,
+    "lru_victim": 213103,
+    "opt_victim": 213358,
+    "gru_prediction": 726.5596313476562,
+    "gru_actual_reuse": 35,
+    "lru_actual_reuse": 12484,
+    "opt_actual_reuse": 149714,
+    "category": "short-range reuse overestimated"
+  },
+  {
+    "dataset": "GCC",
+    "frames": 64,
+    "step": 850639,
+    "requested": 199772,
+    "gru_victim": 196988,
+    "lru_victim": 213103,
+    "opt_victim": 104591,
+    "gru_prediction": 5126.505859375,
+    "gru_actual_reuse": 5,
+    "lru_actual_reuse": 12132,
+    "opt_actual_reuse": 149362,
+    "category": "short-range reuse overestimated"
+  },
+  {
+    "dataset": "SWIM",
+    "frames": 16,
+    "step": 850804,
+    "requested": 139741,
+    "gru_victim": 81298,
+    "lru_victim": 194621,
+    "opt_victim": 168031,
+    "gru_prediction": 155.56063842773438,
+    "gru_actual_reuse": 11,
+    "lru_actual_reuse": 263,
+    "opt_actual_reuse": 149197,
+    "category": "short-range reuse overestimated"
+  },
+  {
+    "dataset": "SWIM",
+    "frames": 4,
+    "step": 850846,
+    "requested": 102591,
+    "gru_victim": 65711,
+    "lru_victim": 102575,
+    "opt_victim": 113739,
+    "gru_prediction": 179.38339233398438,
+    "gru_actual_reuse": 4,
+    "lru_actual_reuse": 8,
+    "opt_actual_reuse": 149155,
+    "category": "short-range reuse overestimated"
+  }
+]

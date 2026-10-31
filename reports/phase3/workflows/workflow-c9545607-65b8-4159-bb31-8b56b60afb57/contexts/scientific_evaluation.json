@@ -1,0 +1,60 @@
+{
+  "agent_id": "test",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/integrity.json",
+          "sha256": "d76dfb6a7a9e5084ba8c1dbb5b824ead50d68a32ed742d6fa9e44b8fe37e2378"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/data_integrity.json",
+          "sha256": "6a7f864ed3df341c8fb4be6a8cd63841c1aea61fdf2718926fbbbc70e7ca2f34"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "testing",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/functional_tests/agent_4_testing.md",
+          "sha256": "da14e73210992653e20fa283d9caa99abdf58a7d7d443cc302c2608e2e8f1ee3"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/functional_tests/agent_4_testing.log",
+          "sha256": "fe9a83932404f4951adc286ca0cecdc94eb1be785109e99f6b8d3e860a26c156"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/functional_tests/testing_execution.json",
+          "sha256": "4ae3d710883a8428ed783dae63f49470e6db32096e864cd29941e7529cb98e54"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/functional_tests/functional_tests.json",
+          "sha256": "f287f34a9765d21beb1be4cf9b6a3345476553a7c48a46d5a0e78c4c9488b905"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:functional_tests",
+      "task_key": "functional_tests"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:scientific_evaluation",
+  "task_key": "scientific_evaluation",
+  "task_type": "TEST_EVALUATION",
+  "workflow_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57"
+}

@@ -1,0 +1,31 @@
+{
+  "agent_id": "frontend",
+  "dependencies": [
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "15f3fc4724042461fbef4a972f8b288285ab5351962dd463f997ec5a4ce31fab"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "5e8594a60aa8b65768d5e0031ddcfd4a40c0c1126cad5789488f0cd282c5d04d"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/integration_audit/integration_audit.json",
+          "sha256": "179cd66b9f712634c788fd598ecd075c48fa97d6efc7235c21aff6499c74c23a"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-orchestration-20261030-002:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage2-orchestration-20261030-002:frontend_audit",
+  "task_key": "frontend_audit",
+  "task_type": "FRONTEND_AUDIT",
+  "workflow_id": "stage2-orchestration-20261030-002"
+}

@@ -1,0 +1,57 @@
+{
+  "agent_id": "debugging",
+  "consumed_artifact_count": 3,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/agent_2_implementation.md",
+      "sha256": "b674e8585cb7ac7006135a4f684f9ce581b715f2221979533a11b4b10dd7ec88",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/implementation_execution.json",
+      "sha256": "993338763f3b9ff6024a82c34ad572d56706e204e96f2d2ddc9e3314c028fd48",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/integration_audit.json",
+      "sha256": "aa9bb8ec035043516ffaac358300fdbac55f7a964e9545346a971e1abbf6494c",
+      "source_task": "integration_audit"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage2-recovery-20261030-001/contexts/diagnostics.json",
+  "dependencies": [
+    {
+      "agent_id": "frontend",
+      "artifacts": [],
+      "required": false,
+      "status": "READY",
+      "task_id": "stage2-recovery-20261030-001:frontend_audit",
+      "task_key": "frontend_audit"
+    },
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "b674e8585cb7ac7006135a4f684f9ce581b715f2221979533a11b4b10dd7ec88"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "993338763f3b9ff6024a82c34ad572d56706e204e96f2d2ddc9e3314c028fd48"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/integration_audit/integration_audit.json",
+          "sha256": "aa9bb8ec035043516ffaac358300fdbac55f7a964e9545346a971e1abbf6494c"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-recovery-20261030-001:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage2-recovery-20261030-001:diagnostics",
+  "workflow_id": "stage2-recovery-20261030-001"
+}

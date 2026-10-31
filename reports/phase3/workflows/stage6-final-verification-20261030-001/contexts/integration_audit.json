@@ -1,0 +1,56 @@
+{
+  "agent_id": "implementation",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "454420890f773520c50e19f2d7f1e8404c687d3ffb23c4617792ce60a22d39f4"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "055dab3d0aa4236e7289870cf7c109976a600fe0de978ee2b4703be0c5989330"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "c4e7482f86a3067a09a6cc478ce7e5ddc77732ec147a2e64f13805e3e94cfccb"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "028aba6a32c445170efba6a1f4b931643e428bc12e0ad88f33b8d107efe03d05"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/staged_contract/staged_contract.json",
+          "sha256": "2db5d45e1f3596a70276714f593474757b15684c2070a89ee839cd7f7fc6aa43"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:integration_audit",
+  "task_key": "integration_audit",
+  "task_type": "INTEGRATION_AUDIT",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

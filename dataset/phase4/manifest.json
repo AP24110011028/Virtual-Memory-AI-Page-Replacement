@@ -1,0 +1,44 @@
+{
+  "schema": "phase4.dataset.v1",
+  "master_configuration": "E3",
+  "seed": 42,
+  "test_partition_read": false,
+  "splits": {
+    "GCC": {
+      "train": {
+        "first_source_step": 1,
+        "last_source_step": 700000,
+        "accesses": 700000,
+        "examples": 34144,
+        "censored": 774
+      },
+      "validation": {
+        "first_source_step": 700001,
+        "last_source_step": 850000,
+        "accesses": 150000,
+        "examples": 8534,
+        "censored": 295
+      }
+    },
+    "SWIM": {
+      "train": {
+        "first_source_step": 1,
+        "last_source_step": 700000,
+        "accesses": 700000,
+        "examples": 34328,
+        "censored": 592
+      },
+      "validation": {
+        "first_source_step": 700001,
+        "last_source_step": 850000,
+        "accesses": 150000,
+        "examples": 8594,
+        "censored": 242
+      }
+    }
+  },
+  "source_hashes": {
+    "GCC": "9c4e83b6b80fa85014f311f716b14375d8778824779ff5f688078546f2524194",
+    "SWIM": "68ce02f62f332f1a8fc4d0794500870fc6e1d874f97afcbebc346b83ee8f2657"
+  }
+}

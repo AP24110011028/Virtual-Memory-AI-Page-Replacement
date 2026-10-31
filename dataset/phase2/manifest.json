@@ -1,0 +1,93 @@
+{
+  "traces": {
+    "GCC": {
+      "source_sha256": "9c4e83b6b80fa85014f311f716b14375d8778824779ff5f688078546f2524194",
+      "total_accesses": 1000000,
+      "splits": {
+        "train": {
+          "first_source_step": 1,
+          "last_source_step": 700000,
+          "accesses": 700000,
+          "query_examples": 34144,
+          "censored_queries": 774
+        },
+        "validation": {
+          "first_source_step": 700001,
+          "last_source_step": 850000,
+          "accesses": 150000,
+          "query_examples": 8534,
+          "censored_queries": 295
+        },
+        "test": {
+          "first_source_step": 850001,
+          "last_source_step": 1000000,
+          "accesses": 150000,
+          "query_examples": 8511,
+          "censored_queries": 333
+        }
+      }
+    },
+    "SWIM": {
+      "source_sha256": "68ce02f62f332f1a8fc4d0794500870fc6e1d874f97afcbebc346b83ee8f2657",
+      "total_accesses": 1000000,
+      "splits": {
+        "train": {
+          "first_source_step": 1,
+          "last_source_step": 700000,
+          "accesses": 700000,
+          "query_examples": 34328,
+          "censored_queries": 592
+        },
+        "validation": {
+          "first_source_step": 700001,
+          "last_source_step": 850000,
+          "accesses": 150000,
+          "query_examples": 8594,
+          "censored_queries": 242
+        },
+        "test": {
+          "first_source_step": 850001,
+          "last_source_step": 1000000,
+          "accesses": 150000,
+          "query_examples": 8563,
+          "censored_queries": 176
+        }
+      }
+    }
+  },
+  "seed": 42,
+  "sequence_length": 16,
+  "window": 64,
+  "horizon": 100000,
+  "event_features": [
+    "recency_before_access",
+    "cumulative_frequency",
+    "recent_window_frequency",
+    "previous_reuse_distance_before_access",
+    "is_write",
+    "seen_before"
+  ],
+  "query_features": [
+    "current_recency",
+    "cumulative_frequency",
+    "recent_window_frequency",
+    "last_completed_reuse_distance",
+    "last_operation_is_write",
+    "seen",
+    "is_resident"
+  ],
+  "input_array_names": [
+    "sequence_ids",
+    "sequence_features",
+    "candidate_ids",
+    "candidate_features"
+  ],
+  "target_array_names": [
+    "target_log",
+    "censored",
+    "target_bound"
+  ],
+  "histories": "Reset for each workload and partition; cold-start evaluation",
+  "target_sentinel": 100000,
+  "sentinel_flag": "next_use_censored=1; unknown or beyond prediction horizon"
+}

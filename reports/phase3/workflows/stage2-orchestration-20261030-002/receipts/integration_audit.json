@@ -1,0 +1,94 @@
+{
+  "agent_id": "implementation",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/integrity.json",
+      "sha256": "911b609715e0d84f160ac3282dc72a2781b07ce2472ad2f1730ff7d84659b8a2",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/data_integrity.json",
+      "sha256": "45fed900f1dc90c903ce02a72ac3e9430c549c528018faf7498d6d37a037f407",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/agent_1_code_generation.md",
+      "sha256": "46729b3222187c14fb626d2e071f69c32f8dd8c08ebf376deb6c2370233c1f0f",
+      "source_task": "staged_contract"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/codegen_execution.json",
+      "sha256": "c9bd2c6743213a394785926af8482fb52276ae0198e195f657bb46d169e1bd73",
+      "source_task": "staged_contract"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/staged_contract.json",
+      "sha256": "e73f24081b21dbb8a962b48ee3bad5837a486f3b67d7daefdab0b6cdba800efb",
+      "source_task": "staged_contract"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage2-orchestration-20261030-002/contexts/integration_audit.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/integrity.json",
+          "sha256": "911b609715e0d84f160ac3282dc72a2781b07ce2472ad2f1730ff7d84659b8a2"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/data_integrity/data_integrity.json",
+          "sha256": "45fed900f1dc90c903ce02a72ac3e9430c549c528018faf7498d6d37a037f407"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage2-orchestration-20261030-002:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "46729b3222187c14fb626d2e071f69c32f8dd8c08ebf376deb6c2370233c1f0f"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "c9bd2c6743213a394785926af8482fb52276ae0198e195f657bb46d169e1bd73"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/staged_contract/staged_contract.json",
+          "sha256": "e73f24081b21dbb8a962b48ee3bad5837a486f3b67d7daefdab0b6cdba800efb"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-orchestration-20261030-002:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage2-orchestration-20261030-002:integration_audit",
+  "workflow_id": "stage2-orchestration-20261030-002"
+}

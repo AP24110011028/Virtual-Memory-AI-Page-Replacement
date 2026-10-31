@@ -1,0 +1,14 @@
+[
+  {
+    "name": "gcc.trace",
+    "sha256": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "original_bytes_preserved": true,
+    "repository_status": "omitted_pending_redistribution_permission"
+  },
+  {
+    "name": "swim.trace",
+    "sha256": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "original_bytes_preserved": true,
+    "repository_status": "omitted_pending_redistribution_permission"
+  }
+]

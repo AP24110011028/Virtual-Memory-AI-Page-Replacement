@@ -1,0 +1,56 @@
+{
+  "agent_id": "implementation",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/integrity.json",
+          "sha256": "d76dfb6a7a9e5084ba8c1dbb5b824ead50d68a32ed742d6fa9e44b8fe37e2378"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/data_integrity/data_integrity.json",
+          "sha256": "6a7f864ed3df341c8fb4be6a8cd63841c1aea61fdf2718926fbbbc70e7ca2f34"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "f42ab2668f6ff0aef7367dd2720bfa6525bdf061c84a0327d35be9cbc9051c63"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "51cda87d038671e3b2af288ff6b9e70ebac9ba6f4bc32a1b0de6dc54a344e907"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/artifacts/staged_contract/staged_contract.json",
+          "sha256": "f726cf5f5e7938e90615d8b7cdfebcf72db5d95a050860db7d573de37dbf56bf"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:integration_audit",
+  "task_key": "integration_audit",
+  "task_type": "INTEGRATION_AUDIT",
+  "workflow_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57"
+}

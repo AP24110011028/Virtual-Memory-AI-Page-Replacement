@@ -1,0 +1,128 @@
+{
+  "schema_version": "phase3.features.v1",
+  "phase": "Stage 3 preparation only; no model trained or evaluated",
+  "configurations": {
+    "E0": {
+      "identifier": "E0",
+      "description": "Original accepted GRU feature schema",
+      "event_features": [
+        "recency_before_access",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "previous_reuse_distance_before_access",
+        "is_write",
+        "seen_before"
+      ],
+      "query_features": [
+        "current_recency",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "last_completed_reuse_distance",
+        "last_operation_is_write",
+        "seen",
+        "is_resident"
+      ],
+      "schema_version": "phase3.features.v1",
+      "sequence_length": 16,
+      "working_set_window": 64,
+      "prediction_horizon": 100000,
+      "page_embedding_buckets": 8192,
+      "scaling": "clip[0,100000] then log1p(value)/log1p(100000); binary features unscaled",
+      "event_dimension": 6,
+      "query_dimension": 7
+    },
+    "E1": {
+      "identifier": "E1",
+      "description": "Original features plus mean completed historical reuse interval",
+      "event_features": [
+        "recency_before_access",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "previous_reuse_distance_before_access",
+        "is_write",
+        "seen_before",
+        "mean_historical_completed_reuse_interval"
+      ],
+      "query_features": [
+        "current_recency",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "last_completed_reuse_distance",
+        "last_operation_is_write",
+        "seen",
+        "is_resident",
+        "mean_historical_completed_reuse_interval"
+      ],
+      "schema_version": "phase3.features.v1",
+      "sequence_length": 16,
+      "working_set_window": 64,
+      "prediction_horizon": 100000,
+      "page_embedding_buckets": 8192,
+      "scaling": "clip[0,100000] then log1p(value)/log1p(100000); binary features unscaled",
+      "event_dimension": 7,
+      "query_dimension": 8
+    },
+    "E2": {
+      "identifier": "E2",
+      "description": "Original features plus candidate working-set membership",
+      "event_features": [
+        "recency_before_access",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "previous_reuse_distance_before_access",
+        "is_write",
+        "seen_before"
+      ],
+      "query_features": [
+        "current_recency",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "last_completed_reuse_distance",
+        "last_operation_is_write",
+        "seen",
+        "is_resident",
+        "working_set_membership_window_64"
+      ],
+      "schema_version": "phase3.features.v1",
+      "sequence_length": 16,
+      "working_set_window": 64,
+      "prediction_horizon": 100000,
+      "page_embedding_buckets": 8192,
+      "scaling": "clip[0,100000] then log1p(value)/log1p(100000); binary features unscaled",
+      "event_dimension": 6,
+      "query_dimension": 8
+    },
+    "E3": {
+      "identifier": "E3",
+      "description": "Original features plus both Phase 3 candidates",
+      "event_features": [
+        "recency_before_access",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "previous_reuse_distance_before_access",
+        "is_write",
+        "seen_before",
+        "mean_historical_completed_reuse_interval"
+      ],
+      "query_features": [
+        "current_recency",
+        "cumulative_frequency",
+        "recent_window_frequency",
+        "last_completed_reuse_distance",
+        "last_operation_is_write",
+        "seen",
+        "is_resident",
+        "mean_historical_completed_reuse_interval",
+        "working_set_membership_window_64"
+      ],
+      "schema_version": "phase3.features.v1",
+      "sequence_length": 16,
+      "working_set_window": 64,
+      "prediction_horizon": 100000,
+      "page_embedding_buckets": 8192,
+      "scaling": "clip[0,100000] then log1p(value)/log1p(100000); binary features unscaled",
+      "event_dimension": 7,
+      "query_dimension": 9
+    }
+  }
+}

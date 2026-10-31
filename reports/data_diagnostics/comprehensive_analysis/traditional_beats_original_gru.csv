@@ -1,0 +1,6 @@
+dataset,frames,algorithm,traditional_faults,gru_faults
+GCC,32,LRU,12928,13398
+GCC,64,LRU,9117,9471
+SWIM,32,LRU,7504,10129
+SWIM,64,FIFO,4548,4668
+SWIM,64,LRU,3167,4668

@@ -1,0 +1,94 @@
+{
+  "agent_id": "testing",
+  "consumed_artifact_count": 7,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/agent_6_backend.md",
+      "sha256": "b432b6cf388684a7e09908c84cc591703282ebe5499e2a3ebdb877444ba2d65e",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_validation.json",
+      "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_execution.json",
+      "sha256": "64fbc9151e0bf7f43693ec30b9fdc62ab5f09f9eb6ac3eb97c570d3d1c97ae96",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_audit.json",
+      "sha256": "ae7d72a3373a644ed0486f8fc73d9f2881ba38530f6588d811b7d39ed1376494",
+      "source_task": "backend_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/agent_3_debugging.md",
+      "sha256": "bb977e42ada291d2d32ec41f69d9a27365b6b2d705c8de48a9e2a96507a7d400",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/debugging_execution.json",
+      "sha256": "6a538d08e370116922880795d8498d92738e5a7409b1165c3606e5f4d8958bea",
+      "source_task": "diagnostics"
+    },
+    {
+      "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/diagnostics.json",
+      "sha256": "0a95c591e1a60c11d796b6676a13ddabdf8a42130fb1cee2cf8f6d1b871466eb",
+      "source_task": "diagnostics"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage2-orchestration-20261030-002/contexts/functional_tests.json",
+  "dependencies": [
+    {
+      "agent_id": "backend",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/agent_6_backend.md",
+          "sha256": "b432b6cf388684a7e09908c84cc591703282ebe5499e2a3ebdb877444ba2d65e"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_validation.json",
+          "sha256": "59ac729ca018a9eacd0a15e1e37736798d2746e44c923bb88e0e83a9748dd6c0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_execution.json",
+          "sha256": "64fbc9151e0bf7f43693ec30b9fdc62ab5f09f9eb6ac3eb97c570d3d1c97ae96"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/backend_audit/backend_audit.json",
+          "sha256": "ae7d72a3373a644ed0486f8fc73d9f2881ba38530f6588d811b7d39ed1376494"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-orchestration-20261030-002:backend_audit",
+      "task_key": "backend_audit"
+    },
+    {
+      "agent_id": "debugging",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/agent_3_debugging.md",
+          "sha256": "bb977e42ada291d2d32ec41f69d9a27365b6b2d705c8de48a9e2a96507a7d400"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/debugging_execution.json",
+          "sha256": "6a538d08e370116922880795d8498d92738e5a7409b1165c3606e5f4d8958bea"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-orchestration-20261030-002/artifacts/diagnostics/diagnostics.json",
+          "sha256": "0a95c591e1a60c11d796b6676a13ddabdf8a42130fb1cee2cf8f6d1b871466eb"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage2-orchestration-20261030-002:diagnostics",
+      "task_key": "diagnostics"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage2-orchestration-20261030-002:functional_tests",
+  "workflow_id": "stage2-orchestration-20261030-002"
+}

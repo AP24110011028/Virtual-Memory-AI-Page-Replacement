@@ -1,0 +1,103 @@
+{
+  "agent_id": "test",
+  "consumed_artifact_count": 8,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/integrity.json",
+      "sha256": "454420890f773520c50e19f2d7f1e8404c687d3ffb23c4617792ce60a22d39f4",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/data_integrity.json",
+      "sha256": "055dab3d0aa4236e7289870cf7c109976a600fe0de978ee2b4703be0c5989330",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/agent_4_testing.md",
+      "sha256": "e2da90d34335df60c37a646cc439cae856ad4614914ea8ea5705b0eba27bfae0",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/agent_4_testing.log",
+      "sha256": "17530821f691811e44239d4c03989a292de2384b609fd8f3be2434792a545d0c",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/testing_execution.json",
+      "sha256": "c061499d02dce80dd66a94b098e1709e43b08aff60c57851a834b849b505324f",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/functional_tests.json",
+      "sha256": "a611b9b0f813e0ff0c03ede0fd5097a61ca5bb0e4328485d7bd7d16270598e80",
+      "source_task": "functional_tests"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage6-final-verification-20261030-001/contexts/scientific_evaluation.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "454420890f773520c50e19f2d7f1e8404c687d3ffb23c4617792ce60a22d39f4"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "055dab3d0aa4236e7289870cf7c109976a600fe0de978ee2b4703be0c5989330"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "testing",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/agent_4_testing.md",
+          "sha256": "e2da90d34335df60c37a646cc439cae856ad4614914ea8ea5705b0eba27bfae0"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/agent_4_testing.log",
+          "sha256": "17530821f691811e44239d4c03989a292de2384b609fd8f3be2434792a545d0c"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/testing_execution.json",
+          "sha256": "c061499d02dce80dd66a94b098e1709e43b08aff60c57851a834b849b505324f"
+        },
+        {
+          "path": "reports/phase3/workflows/stage6-final-verification-20261030-001/artifacts/functional_tests/functional_tests.json",
+          "sha256": "a611b9b0f813e0ff0c03ede0fd5097a61ca5bb0e4328485d7bd7d16270598e80"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage6-final-verification-20261030-001:functional_tests",
+      "task_key": "functional_tests"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:scientific_evaluation",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

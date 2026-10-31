@@ -1,0 +1,9 @@
+{
+  "agent_id": "codegen",
+  "dependencies": [],
+  "schema_version": 1,
+  "task_id": "stage2-orchestration-20261030-002:staged_contract",
+  "task_key": "staged_contract",
+  "task_type": "STAGED_CODE_GENERATION",
+  "workflow_id": "stage2-orchestration-20261030-002"
+}

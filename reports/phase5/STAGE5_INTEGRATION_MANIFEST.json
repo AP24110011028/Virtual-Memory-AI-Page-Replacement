@@ -1,0 +1,69 @@
+{
+  "schema": "stage5.integration_manifest.v1",
+  "stage": 5,
+  "status": "PASS",
+  "workflow_id": "stage5-integration-20261030-001",
+  "workflow_status": "PASS",
+  "workflow_agents_passed": 8,
+  "workflow_messages": 41,
+  "tests": {
+    "baseline_stage4": 102,
+    "final_passed": 114,
+    "failed": 0,
+    "skipped": 0,
+    "new_test_module": "src/test_stage5_integration.py"
+  },
+  "modified_files": [
+    "app/streamlit_app.py",
+    "src/walkthrough.py",
+    "src/test_walkthrough.py"
+  ],
+  "added_files": [
+    "src/test_stage5_integration.py",
+    "reports/phase5/STAGE5_INTEGRATION_PLAN.md",
+    "reports/phase5/STAGE5_FINAL_INTEGRATION_REPORT.md",
+    "reports/phase5/STAGE5_INTEGRATION_MANIFEST.json",
+    "reports/phase3/workflows/stage5-integration-20261030-001/"
+  ],
+  "integration_dependencies": [
+    "src.phase2.model.load_model",
+    "src.phase4.model.load_candidate",
+    "src.phase4.policy.Phase4GRUAI",
+    "src.phase3.features.Phase3History",
+    "src.walkthrough.WalkthroughSimulator"
+  ],
+  "scientific_artifacts": {
+    "models/gru_reuse.pt": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "models/phase4/gru_e1.pt": "38236728784b5c6db9daa9546dbc8c3895a5fc261623f5a9e12415e10d26b3bf",
+    "models/phase4/gru_e2.pt": "f368ed0d3c2594c085ff600671f00aa8c1d844119023291f944f1573be632887",
+    "models/phase4/gru_e3.pt": "f018cb41a6bc4c2120337e648b36593855f32b23b0e80388748a5b01dd18fea3",
+    "dataset/gcc.trace": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "dataset/swim.trace": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "results/phase2/ai_comparison.csv": "2fb93cbd02ff00e897f7fc2f1e91001fe05fed14c1b55595ea462baba4e0aeb5",
+    "results/phase4/validation_comparison.csv": "b21eedc8d8675d806429c85d208dc3e84fc4ca7821e9b9dfc6b8323d0c2d8458",
+    "results/phase4/heldout_selected_comparison.csv": "06cfa97e9be12141e76c0cc45c132f23407276d5dcc85d48cadd752f246f7074",
+    "src/phase3/config.py": "88c76751af3f12f5735a3e1212557a7f9bc64d2a2d136e3b33448d477c865d9f",
+    "src/phase3/features.py": "1dcca84c4ca653510b919414d663fef7b2bfb08c358ec6cffb7f09b3da4a12af",
+    "agents/workflow_engine.py": "4bdf90536e3522778f95963390f692ab1c146ae8f2ee5a0f88c904e7b67bbe7a",
+    "agents/workflow_store.py": "2f12fe10fc03e88b6c80e33c6a87b249667b0f5293e81d0a29eb42d5f78cfb2c"
+  },
+  "integration_file_hashes": {
+    "app/streamlit_app.py": "b8524135afbf84828d07ce12199dac6c7c577562251e41f6ba53d9ccab6de5e7",
+    "src/walkthrough.py": "72ade5798d1059bee0085f6b043b42ff50daf75ded99ce5bda98a0d25eadd92f",
+    "src/test_walkthrough.py": "7bbba0b654952966d3aaf12bebdb90813f147a582e7bf57e414a49598fd1ef1b",
+    "src/test_stage5_integration.py": "1f3081512fb38818041f7d5cf0c23e8592d3dc1b1d0c63fc0ce1291df3c54dbb"
+  },
+  "scientific_notes": {
+    "accepted_default": "Original GRU",
+    "experimental_policy": "Enhanced GRU E3",
+    "heldout_original_faults": 218191,
+    "heldout_e3_faults": 202561,
+    "heldout_reduction_faults": 15630,
+    "heldout_reduction_percent": 7.16,
+    "wins_computed_from_frozen_csv": 9,
+    "losses_computed_from_frozen_csv": 1,
+    "known_regression": "SWIM, 4 frames, +123 faults",
+    "oracle": "OPT only",
+    "retraining_performed": false
+  }
+}

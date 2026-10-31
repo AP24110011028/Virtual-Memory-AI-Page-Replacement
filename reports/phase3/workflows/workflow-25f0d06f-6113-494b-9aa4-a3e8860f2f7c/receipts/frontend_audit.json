@@ -1,0 +1,49 @@
+{
+  "agent_id": "frontend",
+  "consumed_artifact_count": 3,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/agent_2_implementation.md",
+      "sha256": "75e7311e028e99d9bdd51d1b04521a8e6a8345606aa43a6bf4b084422722aba2",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/implementation_execution.json",
+      "sha256": "14c55b963b7e7e6f963dcd475b1ea518f96d961ba5fb168e18cf6c70e6edd82f",
+      "source_task": "integration_audit"
+    },
+    {
+      "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/integration_audit.json",
+      "sha256": "a59740ed645273e133e8258171a94d92caa0307f071f5b50ed21d93fec7e2f28",
+      "source_task": "integration_audit"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/contexts/frontend_audit.json",
+  "dependencies": [
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "75e7311e028e99d9bdd51d1b04521a8e6a8345606aa43a6bf4b084422722aba2"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "14c55b963b7e7e6f963dcd475b1ea518f96d961ba5fb168e18cf6c70e6edd82f"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c/artifacts/integration_audit/integration_audit.json",
+          "sha256": "a59740ed645273e133e8258171a94d92caa0307f071f5b50ed21d93fec7e2f28"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:frontend_audit",
+  "workflow_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c"
+}

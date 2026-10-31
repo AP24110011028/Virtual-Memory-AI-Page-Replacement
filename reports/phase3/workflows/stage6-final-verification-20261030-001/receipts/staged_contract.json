@@ -1,0 +1,11 @@
+{
+  "agent_id": "codegen",
+  "consumed_artifact_count": 0,
+  "consumed_artifacts": [],
+  "context_path": "reports/phase3/workflows/stage6-final-verification-20261030-001/contexts/staged_contract.json",
+  "dependencies": [],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:staged_contract",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

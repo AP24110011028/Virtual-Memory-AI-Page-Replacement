@@ -1,0 +1,11 @@
+{
+  "agent_id": "codegen",
+  "consumed_artifact_count": 0,
+  "consumed_artifacts": [],
+  "context_path": "reports/phase3/workflows/workflow-c9545607-65b8-4159-bb31-8b56b60afb57/contexts/staged_contract.json",
+  "dependencies": [],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57:staged_contract",
+  "workflow_id": "workflow-c9545607-65b8-4159-bb31-8b56b60afb57"
+}

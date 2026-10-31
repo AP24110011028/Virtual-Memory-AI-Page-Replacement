@@ -1,0 +1,9 @@
+{
+  "agent_id": "data",
+  "dependencies": [],
+  "schema_version": 1,
+  "task_id": "stage6-final-verification-20261030-001:data_integrity",
+  "task_key": "data_integrity",
+  "task_type": "DATA_DIAGNOSTICS",
+  "workflow_id": "stage6-final-verification-20261030-001"
+}

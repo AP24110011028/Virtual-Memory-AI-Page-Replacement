@@ -1,0 +1,56 @@
+{
+  "agent_id": "implementation",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "632e19743498db09788258c38af258e75180ea207ef4fc4e7cb614ae0d8727b5"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "94bf2b2ef83216792be8d022d1e140d8dd999b3ce903ed2c7ee67ccd7dfef38c"
+        }
+      ],
+      "required": false,
+      "status": "PASS",
+      "task_id": "stage2-recovery-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "codegen",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/staged_contract/agent_1_code_generation.md",
+          "sha256": "379ff7ba5db3c13f0f02c9b402b3d8c9a6f47e905aa8a0b61e71fa031c2332c7"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/staged_contract/codegen_execution.json",
+          "sha256": "b44a6dab141b4e4671feda845e08843475f215c4727ee5f2750fa78af2281d1e"
+        },
+        {
+          "path": "reports/phase3/workflows/stage2-recovery-20261030-001/artifacts/staged_contract/staged_contract.json",
+          "sha256": "ddb3835548afd282541fd8c675aae7d4f32bf587a28e190a3f2da175610067e9"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage2-recovery-20261030-001:staged_contract",
+      "task_key": "staged_contract"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "stage2-recovery-20261030-001:integration_audit",
+  "task_key": "integration_audit",
+  "task_type": "INTEGRATION_AUDIT",
+  "workflow_id": "stage2-recovery-20261030-001"
+}

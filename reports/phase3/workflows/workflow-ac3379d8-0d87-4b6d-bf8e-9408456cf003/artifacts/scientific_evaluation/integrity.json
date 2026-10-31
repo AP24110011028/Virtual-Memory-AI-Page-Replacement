@@ -1,0 +1,163 @@
+{
+  "mode": "full",
+  "workflow_context": {
+    "mode": "workflow",
+    "schema_version": 1,
+    "workflow_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003",
+    "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:scientific_evaluation",
+    "agent_id": "test",
+    "context_path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/contexts/scientific_evaluation.json",
+    "dependencies": [
+      {
+        "agent_id": "data",
+        "artifacts": [
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/integrity.json",
+            "sha256": "3ecc8710acee3d3fa20cd4868940e25424391b218b6d47165978222b19bbbc54"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/diagnostic_summary.md",
+            "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/eviction_examples.md",
+            "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/data_integrity.json",
+            "sha256": "a14a9d1d179da0fee4f17616d1e940fa814b7bf4f25f5c668c0578d80c214c45"
+          }
+        ],
+        "required": true,
+        "status": "PASS",
+        "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:data_integrity",
+        "task_key": "data_integrity"
+      },
+      {
+        "agent_id": "testing",
+        "artifacts": [
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/agent_4_testing.md",
+            "sha256": "63c6b9195128c950ee06ff487a5700c7784b5ad887981e1c8bb4af9b85bb7b25"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/agent_4_testing.log",
+            "sha256": "615379b965fee0ab6778da300f297588857b4f71dc3baceee479c53e758c26a5"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/testing_execution.json",
+            "sha256": "476f0993a91f23c1a0d7a2b7f8ff2b8a1c6555b436e804902e325e26e8973342"
+          },
+          {
+            "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/functional_tests.json",
+            "sha256": "ad664e4cd6a74c0857fb7dc2f311c6fa9aaf5e7f11e995dd26abdf942bd75007"
+          }
+        ],
+        "required": true,
+        "status": "PASS",
+        "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:functional_tests",
+        "task_key": "functional_tests"
+      }
+    ],
+    "consumed_artifacts": [
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/integrity.json",
+        "sha256": "3ecc8710acee3d3fa20cd4868940e25424391b218b6d47165978222b19bbbc54",
+        "source_task": "data_integrity"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/diagnostic_summary.md",
+        "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+        "source_task": "data_integrity"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/eviction_examples.md",
+        "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+        "source_task": "data_integrity"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/data_integrity/data_integrity.json",
+        "sha256": "a14a9d1d179da0fee4f17616d1e940fa814b7bf4f25f5c668c0578d80c214c45",
+        "source_task": "data_integrity"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/agent_4_testing.md",
+        "sha256": "63c6b9195128c950ee06ff487a5700c7784b5ad887981e1c8bb4af9b85bb7b25",
+        "source_task": "functional_tests"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/agent_4_testing.log",
+        "sha256": "615379b965fee0ab6778da300f297588857b4f71dc3baceee479c53e758c26a5",
+        "source_task": "functional_tests"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/testing_execution.json",
+        "sha256": "476f0993a91f23c1a0d7a2b7f8ff2b8a1c6555b436e804902e325e26e8973342",
+        "source_task": "functional_tests"
+      },
+      {
+        "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/functional_tests/functional_tests.json",
+        "sha256": "ad664e4cd6a74c0857fb7dc2f311c6fa9aaf5e7f11e995dd26abdf942bd75007",
+        "source_task": "functional_tests"
+      }
+    ],
+    "consumed_artifact_count": 8,
+    "receipt_path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/receipts/scientific_evaluation.json"
+  },
+  "tests": {
+    "executed": true,
+    "status": "PASS",
+    "returncode": 0,
+    "tests_run": 129
+  },
+  "original_gru": {
+    "sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "expected_sha256": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "hash_matches": true,
+    "loads": true,
+    "parameter_count": 105841
+  },
+  "protected_hashes_before": {
+    "models/gru_reuse.pt": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "dataset/gcc.trace": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "dataset/swim.trace": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "results/phase2/ai_comparison.csv": "2fb93cbd02ff00e897f7fc2f1e91001fe05fed14c1b55595ea462baba4e0aeb5"
+  },
+  "protected_hashes_after": {
+    "models/gru_reuse.pt": "89a29a6c58c530e8026b97f92b7119030f8ccded440c224fe1e3786a3dd854fe",
+    "dataset/gcc.trace": "7d2a87f2a12b3f6aae1e6164ae31e8dbe44f3e508e23e4be65f2723afb31fcb7",
+    "dataset/swim.trace": "1202a223f9c6cf0f6499ab46212915573976adb9870857ce9f68301344a27a86",
+    "results/phase2/ai_comparison.csv": "2fb93cbd02ff00e897f7fc2f1e91001fe05fed14c1b55595ea462baba4e0aeb5"
+  },
+  "protected_artifacts_unchanged": true,
+  "evaluation": {
+    "rows": 10,
+    "datasets": [
+      "GCC",
+      "SWIM"
+    ],
+    "frames": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "algorithms": [
+      "FIFO",
+      "LRU",
+      "LFU",
+      "OPT",
+      "GRU-AI"
+    ],
+    "issues": [],
+    "partition_requirement": "identical evaluation_split, first_source_step, last_source_step, and total accesses per configuration"
+  },
+  "v2": {
+    "status": "NOT_RUN",
+    "reason": "Pass --validate-v2 to validate the existing checkpoint"
+  },
+  "hybrid_preparation": {
+    "status": "NOT_RUN"
+  }
+}

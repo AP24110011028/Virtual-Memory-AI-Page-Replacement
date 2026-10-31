@@ -1,0 +1,9 @@
+{
+  "agent_id": "data",
+  "dependencies": [],
+  "schema_version": 1,
+  "task_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c:data_integrity",
+  "task_key": "data_integrity",
+  "task_type": "DATA_DIAGNOSTICS",
+  "workflow_id": "workflow-25f0d06f-6113-494b-9aa4-a3e8860f2f7c"
+}

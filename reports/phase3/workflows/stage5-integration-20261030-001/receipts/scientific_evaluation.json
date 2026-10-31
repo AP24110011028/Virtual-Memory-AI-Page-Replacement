@@ -1,0 +1,103 @@
+{
+  "agent_id": "test",
+  "consumed_artifact_count": 8,
+  "consumed_artifacts": [
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/integrity.json",
+      "sha256": "e6c7478705ed7f80f071c2c6d10a72b6c3d30a9b97c3586ea01070e3de416f35",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+      "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/eviction_examples.md",
+      "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/data_integrity.json",
+      "sha256": "aea6060bb711e1e0c082ac693e2b6c4367e84f9e2ec6b5007731885c38419cc1",
+      "source_task": "data_integrity"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/agent_4_testing.md",
+      "sha256": "2e8ec9b23e205d51354204439636a59fde5c065ed9ffb5b7a7153377b3547c06",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/agent_4_testing.log",
+      "sha256": "e7400c607c771288dc557afdd90dcce3faa61e53351d4c748f22ab86bcd1026f",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/testing_execution.json",
+      "sha256": "16a8274f828a6a93f5b6e5b3d7d2e7fd5856a8ce1b68982be2e6e201e0c37096",
+      "source_task": "functional_tests"
+    },
+    {
+      "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/functional_tests.json",
+      "sha256": "929fd239d97a7d5eeba6176b73a2de08adb708d916ffec9a2a6c557e9cba5dfa",
+      "source_task": "functional_tests"
+    }
+  ],
+  "context_path": "reports/phase3/workflows/stage5-integration-20261030-001/contexts/scientific_evaluation.json",
+  "dependencies": [
+    {
+      "agent_id": "data",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/integrity.json",
+          "sha256": "e6c7478705ed7f80f071c2c6d10a72b6c3d30a9b97c3586ea01070e3de416f35"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/diagnostic_summary.md",
+          "sha256": "3dd4cae8c922df64aed0d436309cb580608cb7b3657f749e0a5dc1d7c6ebe879"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/eviction_examples.md",
+          "sha256": "f97df578056b7b75991a5728ffbd43747e2b3527b876c0e6d012fa3725e7d6e9"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/data_integrity/data_integrity.json",
+          "sha256": "aea6060bb711e1e0c082ac693e2b6c4367e84f9e2ec6b5007731885c38419cc1"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:data_integrity",
+      "task_key": "data_integrity"
+    },
+    {
+      "agent_id": "testing",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/agent_4_testing.md",
+          "sha256": "2e8ec9b23e205d51354204439636a59fde5c065ed9ffb5b7a7153377b3547c06"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/agent_4_testing.log",
+          "sha256": "e7400c607c771288dc557afdd90dcce3faa61e53351d4c748f22ab86bcd1026f"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/testing_execution.json",
+          "sha256": "16a8274f828a6a93f5b6e5b3d7d2e7fd5856a8ce1b68982be2e6e201e0c37096"
+        },
+        {
+          "path": "reports/phase3/workflows/stage5-integration-20261030-001/artifacts/functional_tests/functional_tests.json",
+          "sha256": "929fd239d97a7d5eeba6176b73a2de08adb708d916ffec9a2a6c557e9cba5dfa"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "stage5-integration-20261030-001:functional_tests",
+      "task_key": "functional_tests"
+    }
+  ],
+  "mode": "workflow",
+  "schema_version": 1,
+  "task_id": "stage5-integration-20261030-001:scientific_evaluation",
+  "workflow_id": "stage5-integration-20261030-001"
+}

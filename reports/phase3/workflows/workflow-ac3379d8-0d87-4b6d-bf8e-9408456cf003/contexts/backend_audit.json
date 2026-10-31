@@ -1,0 +1,31 @@
+{
+  "agent_id": "backend",
+  "dependencies": [
+    {
+      "agent_id": "implementation",
+      "artifacts": [
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/integration_audit/agent_2_implementation.md",
+          "sha256": "ce539cd09f2c8af7e0d1db0f80ee56a768c0ae3b62f47298416517b90659dd56"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/integration_audit/implementation_execution.json",
+          "sha256": "2eef01fe7736998aa9a806e439493142421e0dec75cdcbfa0b59ba69aed541fe"
+        },
+        {
+          "path": "reports/phase3/workflows/workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003/artifacts/integration_audit/integration_audit.json",
+          "sha256": "be92709763b261b16535739aa303d54198700337e8df9d66fd7bc7e4e32bfef2"
+        }
+      ],
+      "required": true,
+      "status": "PASS",
+      "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:integration_audit",
+      "task_key": "integration_audit"
+    }
+  ],
+  "schema_version": 1,
+  "task_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003:backend_audit",
+  "task_key": "backend_audit",
+  "task_type": "BACKEND_AUDIT",
+  "workflow_id": "workflow-ac3379d8-0d87-4b6d-bf8e-9408456cf003"
+}

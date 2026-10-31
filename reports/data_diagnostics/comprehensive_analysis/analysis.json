@@ -1,0 +1,180 @@
+{
+  "best_causal": [
+    {
+      "dataset": "GCC",
+      "frames": 4,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 34323,
+      "opt_faults": 27605,
+      "gap_to_opt": 6718
+    },
+    {
+      "dataset": "GCC",
+      "frames": 8,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 23278,
+      "opt_faults": 17634,
+      "gap_to_opt": 5644
+    },
+    {
+      "dataset": "GCC",
+      "frames": 16,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 16642,
+      "opt_faults": 12122,
+      "gap_to_opt": 4520
+    },
+    {
+      "dataset": "GCC",
+      "frames": 32,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 11845,
+      "opt_faults": 8519,
+      "gap_to_opt": 3326
+    },
+    {
+      "dataset": "GCC",
+      "frames": 64,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 8258,
+      "opt_faults": 5870,
+      "gap_to_opt": 2388
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 4,
+      "best_causal": "GRU-V2",
+      "best_causal_faults": 47617,
+      "opt_faults": 41172,
+      "gap_to_opt": 6445
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 8,
+      "best_causal": "Original GRU",
+      "best_causal_faults": 33893,
+      "opt_faults": 26266,
+      "gap_to_opt": 7627
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 16,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 18630,
+      "opt_faults": 12116,
+      "gap_to_opt": 6514
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 32,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 7008,
+      "opt_faults": 4412,
+      "gap_to_opt": 2596
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 64,
+      "best_causal": "GRU-LRU Hybrid",
+      "best_causal_faults": 3163,
+      "opt_faults": 2088,
+      "gap_to_opt": 1075
+    }
+  ],
+  "original_gru_beats": {
+    "FIFO": 9,
+    "LRU": 6,
+    "LFU": 10
+  },
+  "traditional_beats_gru": [
+    {
+      "dataset": "GCC",
+      "frames": 32,
+      "algorithm": "LRU",
+      "traditional_faults": 12928,
+      "gru_faults": 13398
+    },
+    {
+      "dataset": "GCC",
+      "frames": 64,
+      "algorithm": "LRU",
+      "traditional_faults": 9117,
+      "gru_faults": 9471
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 32,
+      "algorithm": "LRU",
+      "traditional_faults": 7504,
+      "gru_faults": 10129
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 64,
+      "algorithm": "FIFO",
+      "traditional_faults": 4548,
+      "gru_faults": 4668
+    },
+    {
+      "dataset": "SWIM",
+      "frames": 64,
+      "algorithm": "LRU",
+      "traditional_faults": 3167,
+      "gru_faults": 4668
+    }
+  ],
+  "aggregates": [
+    {
+      "algorithm": "FIFO",
+      "aggregate_faults": 286931,
+      "gap_to_opt": 129127,
+      "gap_to_opt_percent": 81.82745684520037
+    },
+    {
+      "algorithm": "LRU",
+      "aggregate_faults": 235290,
+      "gap_to_opt": 77486,
+      "gap_to_opt_percent": 49.10268434260222
+    },
+    {
+      "algorithm": "LFU",
+      "aggregate_faults": 393393,
+      "gap_to_opt": 235589,
+      "gap_to_opt_percent": 149.29215989455273
+    },
+    {
+      "algorithm": "Original GRU",
+      "aggregate_faults": 218191,
+      "gap_to_opt": 60387,
+      "gap_to_opt_percent": 38.267090821525436
+    },
+    {
+      "algorithm": "GRU-V2",
+      "aggregate_faults": 222433,
+      "gap_to_opt": 64629,
+      "gap_to_opt_percent": 40.955235608729815
+    },
+    {
+      "algorithm": "GRU-LRU Hybrid",
+      "aggregate_faults": 206701,
+      "gap_to_opt": 48897,
+      "gap_to_opt_percent": 30.98590656764087
+    },
+    {
+      "algorithm": "OPT",
+      "aggregate_faults": 157804,
+      "gap_to_opt": 0,
+      "gap_to_opt_percent": 0.0
+    }
+  ],
+  "common_errors": [
+    "overestimating a soon-reused page",
+    "ranking ambiguity as resident sets grow",
+    "workload-sensitive score calibration"
+  ],
+  "complementary_strengths": {
+    "FIFO": "low-cost stable insertion-order fallback; only beats Original GRU at SWIM-64 among FIFO comparisons",
+    "LRU": "strong causal recency baseline; beats Original GRU at GCC/SWIM 32/64",
+    "LFU": "retains long-term popularity but does not beat Original GRU in these frozen tests"
+  }
+}
