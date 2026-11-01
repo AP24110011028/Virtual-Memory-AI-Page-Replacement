@@ -1,0 +1,202 @@
+{
+  "analysis_type": "training-only univariate feature relevance and redundancy analysis",
+  "artifacts": [
+    {
+      "path": "feature_ranking.csv",
+      "sha256": "df7a42730de737011c21cbb1dda49c1a6a670581c4bf6e5ada0815784bb1b94c"
+    },
+    {
+      "path": "feature_redundancy.csv",
+      "sha256": "4ee94b782386fdbb986ae1e7d8a4ae2b43918dc1461bd0b0684ac915f7817a9e"
+    },
+    {
+      "path": "feature_redundancy_comparison.png",
+      "sha256": "9425f6fe7278feb127ed695e81b5f87c40881c699b983a683398f56e6f14713c"
+    },
+    {
+      "path": "gcc_correlation.csv",
+      "sha256": "c0a54bf06ddca1bb92276bfc28ff418e42b15b4c5794b45296e4797be73a27dc"
+    },
+    {
+      "path": "gcc_correlation_heatmap.png",
+      "sha256": "c08a6bcc2531a01f1cb9ad2bc5d0ea725954d5cc165240e34a6e6c2256b5f4bc"
+    },
+    {
+      "path": "gcc_mutual_information.csv",
+      "sha256": "a4f133de42e821b67554516a1312c81e1efca8bf710e173a45ff74e78425ef1c"
+    },
+    {
+      "path": "gcc_mutual_information_ranking.png",
+      "sha256": "a1e809954ffd93537d309a889976075da3c9f1b29006d354afec52f3ddc6fcc0"
+    },
+    {
+      "path": "gcc_spearman_correlation.csv",
+      "sha256": "77054f6c1340d48d2f67d6838694730d5ab30f248d7b36f48345bf292419dd2b"
+    },
+    {
+      "path": "gcc_target_correlation.csv",
+      "sha256": "010cdf9ad6c00a77fd6e5361a4b05f2f0f6190e27fc00959ab041b209a05d88f"
+    },
+    {
+      "path": "proposed_feature_subsets.json",
+      "sha256": "afacf407e6af18c1d9cce4a7708b0b46fe99b6ce186c0db38582c8775d5a0c78"
+    },
+    {
+      "path": "swim_correlation.csv",
+      "sha256": "71dc5e64ee146caf00f96d1184e113174742098fda0cc9fe911e404b93eeba71"
+    },
+    {
+      "path": "swim_correlation_heatmap.png",
+      "sha256": "c10bf5c34f7e4d2e51489ee6446c76848568ac10ad957658de6f210b63606e40"
+    },
+    {
+      "path": "swim_mutual_information.csv",
+      "sha256": "44c6826e90c352aac5d4c6854e45567b5deffebff76abb4029460937203e5258"
+    },
+    {
+      "path": "swim_mutual_information_ranking.png",
+      "sha256": "581cc41f8eb1d4f90f4a692c9b167c18fb1de0a12ea74d69e36b59c262af1423"
+    },
+    {
+      "path": "swim_spearman_correlation.csv",
+      "sha256": "2ba064a49dca35aed239825bb51619fa0babff4eaec402ca6d107ad901ab22f8"
+    },
+    {
+      "path": "swim_target_correlation.csv",
+      "sha256": "bd3e7bc82563c1ea6d1b975ffc47295cdecd79bd66c2566dc230769061ebf62d"
+    }
+  ],
+  "constant_features": {
+    "GCC": [
+      "candidate_seen"
+    ],
+    "SWIM": [
+      "candidate_seen"
+    ]
+  },
+  "feature_names": [
+    "event_recency_before_access",
+    "event_cumulative_frequency",
+    "event_recent_window_frequency",
+    "event_previous_reuse_distance_before_access",
+    "event_is_write",
+    "event_seen_before",
+    "event_mean_historical_completed_reuse_interval",
+    "candidate_current_recency",
+    "candidate_cumulative_frequency",
+    "candidate_recent_window_frequency",
+    "candidate_last_completed_reuse_distance",
+    "candidate_last_operation_is_write",
+    "candidate_seen",
+    "candidate_is_resident",
+    "candidate_mean_historical_completed_reuse_interval",
+    "candidate_working_set_membership_window_64"
+  ],
+  "heldout_results_used_for_selection": false,
+  "model_training_performed": false,
+  "mutual_information_estimator": {
+    "bins": 12,
+    "continuous_target": "target_log",
+    "name": "empirical quantile-histogram mutual information",
+    "note": "Regression label is quantile-binned only inside the nonparametric histogram estimator; this is not a classification task or a page-fault improvement metric.",
+    "units": "nats"
+  },
+  "page_identity_handling": "categorical hashed embedding token documented but excluded from scalar correlation/MI ranking",
+  "proposed_subsets": [
+    {
+      "compatibility": "Requires a new input dimension/checkpoint; cannot load E0-E3 weights.",
+      "excluded": [
+        "candidate_working_set_membership_window_64",
+        "candidate_seen"
+      ],
+      "expected_computational_effect": "Two fewer candidate scalars; marginal tensor/feature-construction reduction.",
+      "identifier": "F1_LEAN_HISTORY_PROPOSAL",
+      "included": [
+        "event_recency_before_access",
+        "event_cumulative_frequency",
+        "event_recent_window_frequency",
+        "event_previous_reuse_distance_before_access",
+        "event_is_write",
+        "event_seen_before",
+        "event_mean_historical_completed_reuse_interval",
+        "candidate_current_recency",
+        "candidate_cumulative_frequency",
+        "candidate_recent_window_frequency",
+        "candidate_last_completed_reuse_distance",
+        "candidate_last_operation_is_write",
+        "candidate_is_resident",
+        "candidate_mean_historical_completed_reuse_interval"
+      ],
+      "novelty_note": "Not presented as a proven improvement or a renamed E1 configuration.",
+      "potential_information_loss": "candidate_seen is constant in sampled training queries but may encode a defensive invariant in other integrations; removal requires compatibility review.",
+      "reason": "Remove one exact transform and one constant-in-training-query scalar while preserving mean reuse and all nonconstant baseline signals.",
+      "required_validation": "Train from scratch on train split, select only on validation, and keep held-out test sealed.",
+      "status": "proposal_only_no_training"
+    }
+  ],
+  "random_seed": 42,
+  "root": "/Users/appidipoojitha/Desktop/Virtual Page Replacement",
+  "sample_size_requested_per_workload": 20000,
+  "samples": {
+    "GCC": {
+      "candidate_shape": [
+        20000,
+        9
+      ],
+      "eligible_uncensored_examples": 33370,
+      "event_shape": [
+        20000,
+        7
+      ],
+      "feature_schema": "phase3.features.v1 / E3",
+      "input": "dataset/phase4/master_train.npz",
+      "input_sha256": "da41d95966df1b1a35b2460ec39c4af229667f257ba7ac47e65297ea775063f4",
+      "page_identity": "hashed candidate/event tokens are categorical embedding inputs and excluded from scalar ranking",
+      "random_seed": 42,
+      "sample_count": 20000,
+      "sample_size_requested": 20000,
+      "sampling": "uniform without replacement from uncensored training query examples; sorted after selection",
+      "source_step_max": 699892,
+      "source_step_min": 90,
+      "split": "train",
+      "target": "target_log = log1p(exact next-use distance); supervised label only",
+      "workload": "GCC"
+    },
+    "SWIM": {
+      "candidate_shape": [
+        20000,
+        9
+      ],
+      "eligible_uncensored_examples": 33736,
+      "event_shape": [
+        20000,
+        7
+      ],
+      "feature_schema": "phase3.features.v1 / E3",
+      "input": "dataset/phase4/master_train.npz",
+      "input_sha256": "da41d95966df1b1a35b2460ec39c4af229667f257ba7ac47e65297ea775063f4",
+      "page_identity": "hashed candidate/event tokens are categorical embedding inputs and excluded from scalar ranking",
+      "random_seed": 10042,
+      "sample_count": 20000,
+      "sample_size_requested": 20000,
+      "sampling": "uniform without replacement from uncensored training query examples; sorted after selection",
+      "source_step_max": 699877,
+      "source_step_min": 60,
+      "split": "train",
+      "target": "target_log = log1p(exact next-use distance); supervised label only",
+      "workload": "SWIM"
+    }
+  },
+  "schema": "phase3_5.feature_selection.v1",
+  "software": {
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  },
+  "strong_correlation_threshold": 0.85,
+  "validation_or_test_data_read": false,
+  "workloads": [
+    "GCC",
+    "SWIM"
+  ]
+}
